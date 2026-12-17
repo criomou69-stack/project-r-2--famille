@@ -33,6 +33,30 @@ video {
 	gap: 8px;
 	padding: 2px 16px;
 }
+.vid {
+	position: relative;
+}
+.date {
+	background-color: black;
+	color: white;
+	width: fit-content;
+	transform: rotate(-5deg);
+}
+.Néejours {
+	display: flex;
+	justify-content: space-between;
+}
+.Yello {
+	background-color: yellow;
+	padding: 50px;
+}
+.renoi {
+	background-color: black;
+	width: fit-content;
+	color: white;
+}
+.pied {
+}
 @media screen and (min-width: 768px) {
 	.textrela {
 		display: flex;
