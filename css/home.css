@@ -49,11 +49,15 @@ video {
 .Yello {
 	background-color: yellow;
 	padding: 50px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
 }
 .renoi {
 	background-color: black;
 	width: fit-content;
 	color: white;
+	padding: 10px;
 }
 .pied {
 }
